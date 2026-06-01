@@ -1,0 +1,558 @@
+{
+	"info": {
+		"_postman_id": "03703fda-8767-4f0e-88a3-b233b4955f38",
+		"name": "Alizadeh Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Section 1",
+			"item": [
+				{
+					"name": "test - home",
+					"request": {
+						"method": "GET",
+						"header": []
+					},
+					"response": []
+				},
+				{
+					"name": "get - index",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:1010/karimi/index",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1010",
+							"path": [
+								"karimi",
+								"index"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get - person",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:1010/json/person/1/ali/alizadeh",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1010",
+							"path": [
+								"json",
+								"person",
+								"1",
+								"ali",
+								"alizadeh"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get  - by - id",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:1010/person?personId=4",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1010",
+							"path": [
+								"person"
+							],
+							"query": [
+								{
+									"key": "personId",
+									"value": "4"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get  - all",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:1010/person/get-all",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1010",
+							"path": [
+								"person",
+								"get-all"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get  - by - info",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:1010/person/get-by-info?name=Ali&lastName=Alizadeh",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1010",
+							"path": [
+								"person",
+								"get-by-info"
+							],
+							"query": [
+								{
+									"key": "name",
+									"value": "Ali"
+								},
+								{
+									"key": "lastName",
+									"value": "Alizadeh"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get  - first",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:1010/person/get-first",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1010",
+							"path": [
+								"person",
+								"get-first"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "get - sorted - persons",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:1010/person/get-sorted-persons",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1010",
+							"path": [
+								"person",
+								"get-sorted-persons"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "create - person",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"id\": 12,\r\n    \"name\": \"Ali\",\r\n    \"lastName\": \"Alizadeh\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:1010/json/create",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1010",
+							"path": [
+								"json",
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "save - person",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Mahdi\",\r\n    \"lastName\": \"Alizadeh\"\r\n}\r\n",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:1010/person/save",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1010",
+							"path": [
+								"person",
+								"save"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update- person",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"id\": 2,\r\n    \"name\": \"Ho3ein\",\r\n    \"lastName\": \"Valizadeh\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:1010/person/update",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1010",
+							"path": [
+								"person",
+								"update"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "update- person Copy",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"id\": 2,\r\n    \"name\": \"Ho3ein\",\r\n    \"lastName\": \"Valizadeh\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:1010/person?personId=4",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "1010",
+							"path": [
+								"person"
+							],
+							"query": [
+								{
+									"key": "personId",
+									"value": "4"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Section 2",
+			"item": [
+				{
+					"name": "book",
+					"item": [
+						{
+							"name": "getAll",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:1010/book",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "1010",
+									"path": [
+										"book"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "get - by - name",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:1010/book/هیاهو",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "1010",
+									"path": [
+										"book",
+										"هیاهو"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "get - by - id",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:1010/book/id/1",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "1010",
+									"path": [
+										"book",
+										"id",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "create",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"name\": \"زمانه\",\r\n    \"price\": \"5000\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:1010/book",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "1010",
+									"path": [
+										"book"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "delete",
+							"request": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:1010/book/1",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "1010",
+									"path": [
+										"book",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "user",
+					"item": [
+						{
+							"name": "getAll",
+							"request": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:1010/user",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "1010",
+									"path": [
+										"user"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "create - user",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"username\": \"Ali\",\r\n    \"password\": \"123\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:1010/user",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "1010",
+									"path": [
+										"user"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "login",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"username\": \"Ali\",\r\n    \"password\": \"123456\"\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:1010/user/login",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "1010",
+									"path": [
+										"user",
+										"login"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "enabled",
+							"request": {
+								"method": "PUT",
+								"header": [],
+								"url": {
+									"raw": "http://localhost:1010/user/enabled/1/false",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "1010",
+									"path": [
+										"user",
+										"enabled",
+										"1",
+										"false"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "shopping card",
+					"item": [
+						{
+							"name": "create",
+							"request": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\r\n    \"userId\": 2,\r\n    \"bookId\": 3,\r\n    \"count\": 10\r\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "http://localhost:1010/shopping-card",
+									"protocol": "http",
+									"host": [
+										"localhost"
+									],
+									"port": "1010",
+									"path": [
+										"shopping-card"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		}
+	]
+}
